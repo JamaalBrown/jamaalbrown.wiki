@@ -1,0 +1,4 @@
+This video is about why am I joining National Wealth Center. Why I also believe my life and will be benefited by National Wealth Center
+Individuals that are other lives as well. I am a 24 year old college dropout that desired different in life then many others. I used ton't want to finish school and work the 9-5 hour jobs for the rest of my life. I had to determine what am I going to pursue in life, then I located National Wealth Center. Or it is possible to say National Wealth Center discovered me. I shall be pursing National Wealth Center as my dream career.
+
+https://www.youtube.com/watch?v=KNs4hVTdHzs
